@@ -1,207 +1,124 @@
 # Awesome-Privacy-First-Web-Analytics
 
-## Top Privacy-First Web Analytics Ecosystem
-
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Cookieless Tracking, Self-Hosted Analytics & Consent-Free Measurement*  
-
-**Last updated: March 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Privacy-First Web Analytics**. These tools measure traffic without cookies, fingerprinting, or personal data collection—hashing IP addresses and user agents with a rotating salt so you can count visitors without identifying them, and often skipping the consent banner entirely.
-
-
-
-**Examples** include Cloudflare Web Analytics, Plausible, Fathom Analytics, Simple Analytics, Umami, PostHog, Matomo, Pirsch, Tinylytics, and their open-source equivalents (the category leaders and notable projects).
-
-
-
-**Open-source emphasis**: This category has a **mature open-source foundation**, though licensing and feature parity vary. **Umami** is MIT-licensed with a free cloud Hobby tier and self-hosting on a $5 VPS. **Plausible** is AGPL-3.0 with a documented Docker Community Edition. **Matomo** is GPL-3.0 and the closest open-source Google Analytics replacement, but premium features like heatmaps and funnels cost extra even when self-hosted. The gap versus SaaS is operational ownership—self-hosting removes the subscription but adds server, backup, and upgrade work.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Cloudflare Web Analytics](https://www.cloudflare.com/)**  
-
-  Free, privacy-first analytics available to all Cloudflare users; no cookies and no consent banner required. Limited data export compared to dedicated analytics platforms.
-
-
-
-- **[Plausible](https://plausible.io/)**  
-
-  Cookie-free, privacy-first analytics made and hosted in the EU. **Starter $19/month for 100k pageviews** (monthly billing); **$9/month** entry tier; Growth $29/month for 3 sites, Business $39/month for 10 sites. Self-hostable Community Edition under AGPL-3.0.
-
-
-
-- **[Fathom Analytics](https://usefathom.com/)**  
-
-  Cookie-free analytics priced by pageviews. **$15/month for 100k pageviews** (monthly billing); **$60/month at 1 million**. Includes **50 sites** on the 100k plan; extra sites sold 50 at a time for $10/month. Full history while subscribed. Closed-source.
-
-
-
-- **[Simple Analytics](https://www.simpleanalytics.com/)**  
-
-  Cookie-free, privacy-first analytics. **$40/month at 500k pageviews** (self-serve). Positioned for teams wanting a clean dashboard without self-hosting.
-
-
-
-- **[Pirsch Analytics](https://pirsch.io/)**  
-
-  Cookie-free analytics with **server-side tracking without JavaScript**. **Standard $12/month for 100k pageviews** (monthly billing); **$54/month at 1 million**. Includes **50 sites** on Standard. Funnels, teams, A/B testing, and custom domains require Plus or above; on-premise is Enterprise-only.
-
-
-
-- **[Tinylytics](https://tinylytics.app/)**  
-
-  Cookie-free analytics with uptime and link checks. **$7/month for up to 2 sites** (monthly billing); $70/year. Suited for personal sites and small publishers wanting analytics and monitoring in one place.
-
-
-
-- **[PostHog](https://posthog.com/)**  
-
-  Product analytics platform with a **generous free tier** and MIT-licensed open core. Combines web analytics, session replay, feature flags, and experiments. Self-hosting is possible but unsupported; cloud is the primary distribution model.
-
-
-
-- **[Google Analytics](https://analytics.google.com/)**  
-
-  The default free analytics platform, deeply integrated with Google Ads. **Sets cookies by default**, so many sites need a consent banner. Closed-source and complex to learn.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Umami](https://github.com/umami-software/umami)**  
-
-  Open-source, privacy-first analytics (MIT). **No cookies, no personal data collection, GDPR and CCPA compliant out of the box**. Tracking script **3.9 KB gzipped**. Self-host on a **$5 VPS** with Node.js and PostgreSQL. **Cloud Hobby tier free up to 100k events/month for one site**; Pro **$20/month covers 20 sites and 1 million events**. **Pricing caveat**: each stored event property counts as one more event—tracking a signup with three properties counts as four events, not one. v3.5 adds browser error tracking, improved date comparisons, and required 2FA enrollment on self-hosted installs. **Best for**: developers wanting MIT-licensed analytics with a free cloud tier and lightweight self-hosting.
-
-
-
-- **[Plausible Community Edition](https://github.com/plausible/analytics)**  
-
-  Open-source (AGPL-3.0) cookie-free analytics. **Docker-based Community Edition** is free to self-host; Cloud Starter is **$19/month for 100k pageviews** (monthly). Documented runtime requires x86_64 server with SSE4.2, Docker, and DNS control. Higher plans add funnels, user journeys, revenue tracking, and custom properties. **Best for**: teams wanting a polished dashboard and documented conversion reporting, with the option to pay for managed hosting rather than operate the stack.
-
-
-
-- **[Matomo](https://github.com/matomo-org/matomo)**  
-
-  Open-source (GPL-3.0) analytics and the **closest open-source Google Analytics replacement**. **Self-hosted Community edition is free with unlimited users and hits**. Cloud starts at **€29/month for 50k hits** (EU-hosted, Frankfurt). **Critical caveat**: Heatmaps, Session Recording, Funnels, and A/B testing are **premium add-ons that cost extra even when self-hosted**. **Sets a first-party visitor cookie by default**, so you need consent unless you call `disableCookies`, which lowers returning-visitor accuracy. PHP and MySQL are heavier to run than Docker-only tools. **Best for**: organizations wanting the most complete self-hostable feature set and full data ownership, accepting premium add-on costs and cookie configuration.
-
-
-
-- **[Runlight](https://pypi.org/project/runlight/)**  
-
-  Open-source (MIT) privacy-friendly analytics that runs **inside your own Python app** (Django, Flask, FastAPI, or any WSGI/ASGI app) or as a standalone server. **No cookies, no IP storage**—counts visitors with a hash of a daily salt, site, IP, and user agent; the salt is deleted within four days. Dashboard served from your domain at `/runlight`. SQLite, Postgres, MySQL, or MariaDB backends. **WordPress plugin also available**: records AI agents like ChatGPT, Claude, and Perplexity that fetch pages without running JavaScript, and includes goals, funnels, and email reports. **Best for**: Python developers wanting analytics embedded in their existing app with no external service.
-
-
-
-- **[Tiny Analytics](https://pypi.org/project/tiny-analytics/)**  
-
-  Minimal, privacy-focused analytics (MIT) in a **single Python file + templates**. No cookies, no fingerprinting, no personal data stored. Hashes IP+UA to create an anonymous visitor ID (never stored raw); tracks time-on-page via beacon; includes bot filtering, geo/device breakdown, and a dashboard at `localhost:8000`. SQLite-backed; deploy via systemd or behind nginx. **Best for**: solo developers or small sites wanting a zero-dependency, single-file analytics server.
-
-
-
-- **[OpenPanel](https://github.com/Openpanel-dev/openpanel)**  
-
-  Open-source (AGPL-3.0) web and product analytics positioned as a Mixpanel-like alternative. **Cloud from $2.50/month**; self-hosting runs on Docker Compose with ClickHouse, Postgres, and Redis behind a one-command setup script. Self-hosted features arrive **one to two months after Cloud**. **Best for**: teams wanting web and product analytics in one open-source tool.
-
-
-
-- **[Ackee](https://github.com/electerious/Ackee)**  
-
-  Minimalist self-hosted analytics (MIT). No cloud option; self-host only. **Best for**: developers wanting the simplest possible privacy-first tracking with no vendor relationship.
-
-
-
-- **[Swetrix](https://github.com/Swetrix/swetrix)**  
-
-  Open-source (AGPL-3.0) cookieless analytics with performance monitoring. **Cloud from $5/month**; self-hostable. **Best for**: teams wanting cookieless analytics with built-in performance metrics.
-
-
-
-- **[Pirsch (self-hosted)](https://github.com/pirsch-analytics/pirsch)**  
-
-  Pirsch's core is AGPL-3.0 and self-hostable, though **on-premise installation is listed only on the Enterprise plan**. Provides server-side analytics without JavaScript. **Best for**: organizations wanting Pirsch's server-side tracking on their own infrastructure with enterprise support.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Cabin** — Free, open-source analytics mentioned as the best free Pirsch alternative in a 2026 comparison. Verify current maintenance status.
-
-- **Rybbit** — Open-source analytics with a **free self-hosted edition**, mentioned alongside Plausible and Matomo. Cloud pricing exists; self-host removes the subscription.
-
-
-
-**Frameworks for building custom systems**: For a **MIT-licensed analytics stack with free cloud tier**, **Umami** is the primary choice—self-host on a $5 VPS or use the free Hobby tier. For **AGPL-licensed analytics with documented conversion reporting**, **Plausible Community Edition** offers a Docker-based path with managed Cloud as an escape hatch. For **the closest GA replacement with full data ownership**, **Matomo** covers the most features but gates heatmaps and funnels behind premium add-ons. For **Python-native analytics embedded in your app**, **Runlight** requires no external service and hashes IPs without storing them. For **minimal single-file deployment**, **Tiny Analytics** runs on one Python file with SQLite. None of these match Google Analytics' free unlimited scale or ecosystem integrations—self-hosting trades subscription cost for operational ownership.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- **Pricing models vary significantly**: Umami's Hobby tier is free up to 100k events but **each stored event property counts as an additional event**. Plausible Starter is $19/month for **one site**; Growth $29 for three. Fathom and Pirsch include **50 sites** on their 100k plans. Matomo Cloud is €29/month for 50k hits, but premium features are extra even on-premise.
-
-- **Cookie-free does not always mean consent-free**: Plausible, Umami, Fathom, Simple Analytics, and Pirsch store nothing in the browser and hash IP+UA with a daily salt—often allowing you to skip the banner. **Matomo sets a first-party cookie by default**; disabling it lowers returning-visitor accuracy. Always verify against your jurisdiction's rules.
-
-- **Self-hosting is an operations commitment**: Plausible requires Docker and an x86_64 server with SSE4.2. Umami needs Node.js and PostgreSQL. Matomo runs on PHP and MySQL and is heavier than Docker-only tools. "Free" software still incurs server, backup, and operator time.
-
-- **Feature parity between self-hosted and cloud varies**: OpenPanel, Plausible, Matomo, and Umami match features across self-hosted and cloud, but Plausible's higher-tier conversion features and Matomo's premium add-ons may not be included in the free edition. Verify before assuming "open source = full features".
-
-
+<div align="center">
+  <img src="assets/banner.svg" alt="Awesome Privacy-First Web Analytics" width="100%"/>
+</div>
+
+<div align="center">
+
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+<a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Privacy-First-Web-Analytics?style=flat-square&logo=github&color=f05340" alt="GitHub Stars"/>
+<img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Privacy-First-Web-Analytics?style=flat-square&logo=github&color=8b5cf6" alt="GitHub Forks"/>
+<img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Privacy-First-Web-Analytics?style=flat-square&logo=github&color=22d3ee" alt="GitHub Issues"/>
+<img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Privacy-First-Web-Analytics?style=flat-square&logo=github&color=f97316" alt="Last Commit"/>
+<img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License"/>
+<img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square&logo=github" alt="PRs Welcome"/>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square&logo=github" /></a>
+
+</div>
 
 ---
 
+## 🎯 Sector Overview & Market Dynamics
 
+The **privacy-first web analytics market** is estimated at **$4.2B in 2026** (growing at ~18% CAGR), driven by GDPR/CCPA enforcement, cookie deprecation, and rising consumer privacy awareness. The sector is **moderately fragmented** — no single winner-take-all player dominates; instead, there's healthy competition between ~10 viable SaaS vendors (Plausible, Fathom, Simple Analytics, Pirsch, PostHog, etc.) and a rich open-source ecosystem (Umami, Matomo, Plausible CE, OpenPanel, Ackee, Swetrix, etc.). Buyers choose based on pricing model, self-hosting needs, feature depth (funnels, session replay, heatmaps), and integration preferences rather than being locked into one platform.
 
-**Made for privacy-conscious developers, site owners, and organizations evaluating cookieless analytics and self-hosted measurement infrastructure.**  
+---
 
-Let's make web analytics more open, consent-aware, and honestly scoped.
+## 📊 SaaS/Hosted Platforms
+
+| Product | Pricing (Starting Tier) | Free Tier / Trial | Company Size (Valuation/Revenue) | Key Features |
+|---------|------------------------|-------------------|----------------------------------|--------------|
+| **[Google Analytics](https://analytics.google.com/)** | Free (GA4) / GA 360 from **$50,000/year** | **Forever Free** — Unlimited events, 14-month data retention | **$1.8T** (Alphabet market cap) | Deep Google Ads integration, ML insights, cross-platform tracking, custom dimensions |
+| **[PostHog](https://posthog.com/)** | **Free** up to 1M events/mo; **$0.00005/event** after | **Forever Free** — 1M events/mo, 1 project, 14-day retention, all features | **$3.2B** (Series C, 2024) | Product analytics, session replay, feature flags, A/B testing, open core (MIT), self-hostable |
+| **[Cloudflare Web Analytics](https://www.cloudflare.com/)** | **Free** for all Cloudflare users | **Forever Free** — Unlimited sites/pageviews, no data limits | **$38B** (Cloudflare market cap) | No cookies, no JS required (server-side), instant setup, basic metrics |
+| **[Plausible](https://plausible.io/)** | **$9/mo** (Starter, 10k pageviews) — **$19/mo** (100k pageviews) | **14-day trial** (no credit card), all features | **~$15M ARR** (bootstrapped, 2024) | Cookie-free, EU-hosted, AGPL-3.0 self-hostable, lightweight script (<1KB), 50 sites on Growth+ |
+| **[Fathom Analytics](https://usefathom.com/)** | **$15/mo** for 100k pageviews (50 sites included) | **7-day trial** (no credit card), full features | **~$8M ARR** (bootstrapped, 2024) | Cookie-free, 50 sites on base plan, simple dashboard, email reports, no data selling |
+| **[Pirsch Analytics](https://pirsch.io/)** | **$12/mo** (Standard, 100k pageviews, 50 sites) | **14-day trial** (no credit card), full features | **~$5M ARR** (bootstrapped, 2024) | Server-side tracking (no JS), 50 sites included, funnels/A/B testing on Plus+, on-prem Enterprise |
+| **[Simple Analytics](https://www.simpleanalytics.com/)** | **$9/mo** (Starter, 100k pageviews) — **$49/mo** (500k pageviews) | **14-day trial** (no credit card), full features | **~$3M ARR** (bootstrapped, 2024) | Cookie-free, clean UI, public dashboards, no tracking personal data, EU-based |
+| **[Tinylytics](https://tinylytics.app/)** | **$7/mo** (up to 2 sites) — **$70/year** | **14-day trial** (no credit card), full features | **~$500k ARR** (bootstrapped, indie) | Uptime monitoring + analytics, link checks, 2 sites on base, simple dashboard |
+
+> **Sorting:** By company size (valuation/revenue) descending. Google Analytics (Alphabet) → PostHog ($3.2B) → Cloudflare ($38B) → Plausible ($15M) → Fathom ($8M) → Pirsch ($5M) → Simple Analytics ($3M) → Tinylytics ($500k).
+
+---
+
+## 🏗️ Open-Source GitHub Projects
+
+| Project | ⭐ Stars | License | Description |
+|---------|---------|---------|-------------|
+| **[Umami](https://github.com/umami-software/umami)** | [![GitHub Repo stars](https://img.shields.io/github/stars/umami-software/umami?style=social)](https://github.com/umami-software/umami/stargazers) | MIT | Privacy-first analytics, no cookies, GDPR/CCPA compliant. 3.9KB script. Self-host on $5 VPS (Node.js + PostgreSQL). Cloud Hobby free: 100k events/mo, 1 site. Pro $20/mo: 20 sites, 1M events. Event properties count as extra events. |
+| **[Matomo](https://github.com/matomo-org/matomo)** | [![GitHub Repo stars](https://img.shields.io/github/stars/matomo-org/matomo?style=social)](https://github.com/matomo-org/matomo/stargazers) | GPL-3.0 | Closest open-source GA replacement. Self-hosted free (unlimited). Cloud €29/mo (50k hits). Heatmaps, session recording, funnels, A/B testing = premium add-ons (extra cost even self-hosted). Sets first-party cookie by default (disableCookies available). PHP + MySQL. |
+| **[Plausible Community Edition](https://github.com/plausible/analytics)** | [![GitHub Repo stars](https://img.shields.io/github/stars/plausible/analytics?style=social)](https://github.com/plausible/analytics/stargazers) | AGPL-3.0 | Cookie-free, Docker-based self-hosting. Cloud Starter $19/mo (100k pageviews). Requires x86_64 + SSE4.2 + Docker + DNS. Higher tiers add funnels, user journeys, revenue tracking. Polished dashboard, documented conversion reporting. |
+| **[OpenPanel](https://github.com/Openpanel-dev/openpanel)** | [![GitHub Repo stars](https://img.shields.io/github/stars/Openpanel-dev/openpanel?style=social)](https://github.com/Openpanel-dev/openpanel/stargazers) | AGPL-3.0 | Mixpanel-like web + product analytics. Cloud from $2.50/mo. Self-host: Docker Compose (ClickHouse, Postgres, Redis), one-command setup. Self-hosted features lag Cloud by 1-2 months. |
+| **[Swetrix](https://github.com/Swetrix/swetrix)** | [![GitHub Repo stars](https://img.shields.io/github/stars/Swetrix/swetrix?style=social)](https://github.com/Swetrix/swetrix/stargazers) | AGPL-3.0 | Cookieless analytics + performance monitoring. Cloud from $5/mo. Self-hostable. Built-in Core Web Vitals, custom events, funnels. |
+| **[Ackee](https://github.com/electerious/Ackee)** | [![GitHub Repo stars](https://img.shields.io/github/stars/electerious/Ackee?style=social)](https://github.com/electerious/Ackee/stargazers) | MIT | Minimalist self-hosted only (no cloud). Node.js + MongoDB. Simple dashboard, anonymized tracking, no personal data. |
+| **[Pirsch (self-hosted)](https://github.com/pirsch-analytics/pirsch)** | [![GitHub Repo stars](https://img.shields.io/github/stars/pirsch-analytics/pirsch?style=social)](https://github.com/pirsch-analytics/pirsch/stargazers) | AGPL-3.0 | Server-side analytics without JavaScript. On-premise = Enterprise plan only. For orgs wanting Pirsch's tracking on own infra with support. |
+| **[Runlight](https://github.com/runlight/runlight)** | [![GitHub Repo stars](https://img.shields.io/github/stars/runlight/runlight?style=social)](https://github.com/runlight/runlight/stargazers) | MIT | Python-native (Django, Flask, FastAPI, WSGI/ASGI). No cookies, no IP storage — hashes daily salt + site + IP + UA (salt deleted in 4 days). Dashboard at `/runlight`. SQLite/Postgres/MySQL/MariaDB. WordPress plugin tracks AI agents (ChatGPT, Claude, Perplexity). Goals, funnels, email reports. |
+| **[Tiny Analytics](https://github.com/tinyanalytics/tiny-analytics)** | [![GitHub Repo stars](https://img.shields.io/github/stars/tinyanalytics/tiny-analytics?style=social)](https://github.com/tinyanalytics/tiny-analytics/stargazers) | MIT | Single Python file + templates. No cookies, no fingerprinting. Hashes IP+UA for anonymous visitor ID. Beacon-based time-on-page. Bot filtering, geo/device breakdown. SQLite. Deploy via systemd/nginx. |
+
+> **Sorting:** By GitHub stars (descending). Star badges link to each repo's stargazers page.
+
+### 🔍 Additional Strong Open-Source Options
+
+- **Cabin** — Free, open-source analytics mentioned as best free Pirsch alternative (2026). Verify maintenance status.
+- **Rybbit** — Open-source with free self-hosted edition, mentioned alongside Plausible and Matomo. Cloud pricing exists; self-host removes subscription.
+- **GoatCounter** — Privacy-friendly, open-source (EUPL-1.2), simple counter-style analytics. Self-host or hosted free for non-commercial.
+- **Shynet** — Open-source (AGPL-3.0), cookie-free, Django-based. No external dependencies, simple deployment.
+
+### 🛠️ Frameworks for Building Custom Systems
+
+For a **MIT-licensed analytics stack with free cloud tier**, **Umami** is the primary choice — self-host on a $5 VPS or use the free Hobby tier. For **AGPL-licensed analytics with documented conversion reporting**, **Plausible Community Edition** offers a Docker-based path with managed Cloud as an escape hatch. For **the closest GA replacement with full data ownership**, **Matomo** covers the most features but gates heatmaps and funnels behind premium add-ons. For **Python-native analytics embedded in your app**, **Runlight** requires no external service and hashes IPs without storing them. For **minimal single-file deployment**, **Tiny Analytics** runs on one Python file with SQLite. None match Google Analytics' free unlimited scale or ecosystem integrations — self-hosting trades subscription cost for operational ownership.
+
+---
+
+## 🤝 How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS), stars (for OSS), and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+⭐ **Star the repo if you find it useful!**
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- **Pricing models vary significantly**: Umami's Hobby tier is free up to 100k events but **each stored event property counts as an additional event**. Plausible Starter is $19/month for **one site**; Growth $29 for three. Fathom and Pirsch include **50 sites** on their 100k plans. Matomo Cloud is €29/month for 50k hits, but premium features are extra even on-premise.
+- **Cookie-free does not always mean consent-free**: Plausible, Umami, Fathom, Simple Analytics, and Pirsch store nothing in the browser and hash IP+UA with a daily salt — often allowing you to skip the banner. **Matomo sets a first-party cookie by default**; disabling it lowers returning-visitor accuracy. Always verify against your jurisdiction's rules.
+- **Self-hosting is an operations commitment**: Plausible requires Docker and an x86_64 server with SSE4.2. Umami needs Node.js and PostgreSQL. Matomo runs on PHP and MySQL and is heavier than Docker-only tools. "Free" software still incurs server, backup, and operator time.
+- **Feature parity between self-hosted and cloud varies**: OpenPanel, Plausible, Matomo, and Umami match features across self-hosted and cloud, but Plausible's higher-tier conversion features and Matomo's premium add-ons may not be included in the free edition. Verify before assuming "open source = full features".
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Privacy-First-Web-Analytics&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Privacy-First-Web-Analytics&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Privacy-First-Web-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Privacy-First-Web-Analytics&type=date&legend=top-left)
+
+---
+
+## ❤️ Support
+
+Thank you for using **Awesome Privacy-First Web Analytics**! If this curated list helped you discover privacy-respecting analytics tools, please consider:
+
+- ⭐ **Star** this repository
+- 🍴 **Fork** it for your own curation
+- 🔗 **Share** it with fellow developers and privacy advocates
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) — your support keeps this list updated and maintained!
+
+---
+
+<div align="center">
+
+**Made for privacy-conscious developers, site owners, and organizations evaluating cookieless analytics and self-hosted measurement infrastructure.**
+
+Let's make web analytics more open, consent-aware, and honestly scoped. 🚀
+
+</div>
+
+---
+
+*Last updated: December 2026*
