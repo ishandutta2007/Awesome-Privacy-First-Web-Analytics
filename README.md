@@ -8,7 +8,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Privacy-First-Web-Analytics?style=flat-square&logo=github&color=f05340" alt="GitHub Stars"/>
+<img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Privacy-First-Web-Analytics?style=flat-square&logo=github&color=f05340" alt="GitHub_Stars"/>
 <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Privacy-First-Web-Analytics?style=flat-square&logo=github&color=8b5cf6" alt="GitHub Forks"/>
 <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Privacy-First-Web-Analytics?style=flat-square&logo=github&color=22d3ee" alt="GitHub Issues"/>
 <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Privacy-First-Web-Analytics?style=flat-square&logo=github&color=f97316" alt="Last Commit"/>
@@ -45,7 +45,7 @@ The **privacy-first web analytics market** is estimated at **$4.2B in 2026** (gr
 
 ## 🏗️ Open-Source GitHub Projects
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[Umami](https://github.com/umami-software/umami)** | [![GitHub Repo stars](https://img.shields.io/github/stars/umami-software/umami?style=social)](https://github.com/umami-software/umami/stargazers) | MIT | Privacy-first analytics, no cookies, GDPR/CCPA compliant. 3.9KB script. Self-host on $5 VPS (Node.js + PostgreSQL). Cloud Hobby free: 100k events/mo, 1 site. Pro $20/mo: 20 sites, 1M events. Event properties count as extra events. |
 | **[Matomo](https://github.com/matomo-org/matomo)** | [![GitHub Repo stars](https://img.shields.io/github/stars/matomo-org/matomo?style=social)](https://github.com/matomo-org/matomo/stargazers) | GPL-3.0 | Closest open-source GA replacement. Self-hosted free (unlimited). Cloud €29/mo (50k hits). Heatmaps, session recording, funnels, A/B testing = premium add-ons (extra cost even self-hosted). Sets first-party cookie by default (disableCookies available). PHP + MySQL. |
@@ -57,7 +57,7 @@ The **privacy-first web analytics market** is estimated at **$4.2B in 2026** (gr
 | **[Runlight](https://github.com/runlight/runlight)** | [![GitHub Repo stars](https://img.shields.io/github/stars/runlight/runlight?style=social)](https://github.com/runlight/runlight/stargazers) | MIT | Python-native (Django, Flask, FastAPI, WSGI/ASGI). No cookies, no IP storage — hashes daily salt + site + IP + UA (salt deleted in 4 days). Dashboard at `/runlight`. SQLite/Postgres/MySQL/MariaDB. WordPress plugin tracks AI agents (ChatGPT, Claude, Perplexity). Goals, funnels, email reports. |
 | **[Tiny Analytics](https://github.com/tinyanalytics/tiny-analytics)** | [![GitHub Repo stars](https://img.shields.io/github/stars/tinyanalytics/tiny-analytics?style=social)](https://github.com/tinyanalytics/tiny-analytics/stargazers) | MIT | Single Python file + templates. No cookies, no fingerprinting. Hashes IP+UA for anonymous visitor ID. Beacon-based time-on-page. Bot filtering, geo/device breakdown. SQLite. Deploy via systemd/nginx. |
 
-> **Sorting:** By GitHub stars (descending). Star badges link to each repo's stargazers page.
+> **Sorting:** By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.
 
 ### 🔍 Additional Strong Open-Source Options
 
@@ -76,7 +76,7 @@ For a **MIT-licensed analytics stack with free cloud tier**, **Umami** is the pr
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS), stars (for OSS), and whether it's SaaS or open-source.
+3. Include: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS), GitHub_Stars (for OSS), and whether it's SaaS or open-source.
 4. Submit PR with a short explanation.
 
 ⭐ **Star the repo if you find it useful!**
